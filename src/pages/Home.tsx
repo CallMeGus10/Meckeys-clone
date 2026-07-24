@@ -5,7 +5,6 @@ import ProductToolbar from "../components/ProductToolbar";
 import Footer from "../components/Footer";
 import { useState } from "react";
 import { useProducts } from "../hooks/useProducts";
-import Breadcrumb from "../components/Breadcrumb";
 
 function Home() {
   const [minPrice, setMinPrice] = useState(0);
