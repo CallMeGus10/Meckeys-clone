@@ -1,6 +1,9 @@
 import { useCart } from "../context/CartContext";
+import { useNavigate } from "react-router-dom";
 
 function Cart() {
+  const navigate = useNavigate();
+
   const {
     cartItems,
     removeFromCart,
@@ -15,6 +18,12 @@ function Cart() {
   if (cartItems.length === 0) {
     return (
       <div className="mx-auto max-w-7xl px-6 py-20 text-center">
+        <button
+          onClick={() => (navigate(-1))}
+          className="mb-20 flex items-center gap-2 text-lg font-medium text-gray-700 hover:text-black"
+        >
+          ← Back
+        </button>
         <h1 className="text-3xl font-bold">
           Your Cart is Empty
         </h1>
@@ -28,6 +37,13 @@ function Cart() {
 
   return (
     <div className="mx-auto max-w-7xl px-6 py-10">
+
+      <button
+        onClick={() => (navigate(-1))}
+        className="mb-10 flex items-center gap-2 text-lg font-medium text-gray-700 hover:text-black"
+      >
+        ← Back
+      </button>
 
       <h1 className="mb-8 text-3xl font-bold">
         Shopping Cart

@@ -37,7 +37,7 @@ function PriceSlider({
   }
 
   return (
-    <div className="border-b border-gray-200 pb-8">
+    <div className="mt-10 border-b border-gray-200 pb-8">
       <h2 className="mb-6 text-xl font-semibold">
         Price
       </h2>

@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { useNavigate, useParams } from "react-router-dom";
 import { useProduct } from "../hooks/useProduct";
 import { useCart } from "../context/CartContext";
 
@@ -6,6 +6,8 @@ function ProductDetails() {
     const { id } = useParams();
 
     const { addToCart } = useCart();
+
+    const navigate = useNavigate();
 
     const {
       data: product,
@@ -23,6 +25,13 @@ function ProductDetails() {
 
     return (
          <div className="mx-auto max-w-7xl px-6 py-10">
+
+          <button
+            onClick={() => navigate(-1)}
+            className="mb-10 flex items-center gap-2 text-lg font-medium text-gray-700 hover:text-black"
+          >
+            ← Back
+          </button>
       
       <div className="grid grid-cols-1 gap-10 md:grid-cols-2">
 

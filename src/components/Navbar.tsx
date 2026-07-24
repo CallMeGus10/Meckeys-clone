@@ -28,9 +28,9 @@ function Navbar({
 );
  
   return (
-    <header className="relative bg-[#222222] text-white">
+    <header className="fixed w-full z-10 bg-[#222222] text-white">
 
-      <div className="mx-auto flex max-w-[1400px] items-center px-5">
+      <div className="mx-auto flex max-w-[1400px] items-center justify-between px-5">
 
         <div className="mr-8 flex flex-col">
 
@@ -42,7 +42,7 @@ function Navbar({
 
         </div>
 
-        <nav className="flex flex-1 flex-wrap items-center gap-x-8 gap-y-2 py-3 text-sm font-semibold">
+        <nav className="hidden md:flex flex-1 flex-wrap items-center gap-x-8 gap-y-2 py-3 text-sm font-semibold">
 
           <a href="#" className="hover:text-gray-300">
             DEALZONE

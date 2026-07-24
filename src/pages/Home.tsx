@@ -2,8 +2,10 @@ import Navbar from "../components/Navbar";
 import Sidebar from "../components/Sidebar";
 import ProductGrid from "../components/ProductGrid";
 import ProductToolbar from "../components/ProductToolbar";
+import Footer from "../components/Footer";
 import { useState } from "react";
 import { useProducts } from "../hooks/useProducts";
+import Breadcrumb from "../components/Breadcrumb";
 
 function Home() {
   const [minPrice, setMinPrice] = useState(0);
@@ -191,7 +193,7 @@ function Home() {
 
       <main className="mx-auto max-w-[1400px] px-4 py-10">
 
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[240px_1fr]">
+        <div className="grid grid-col gap-8 lg:grid-cols-[240px_1fr]">
 
           <aside>
             <Sidebar 
@@ -213,6 +215,7 @@ function Home() {
           </aside>
 
           <section>
+
 
             <ProductToolbar 
               sort={sort}
@@ -260,6 +263,8 @@ function Home() {
         </div>
 
       </main>
+
+      <Footer />
     </div>
   );
 }

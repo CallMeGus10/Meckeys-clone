@@ -17,7 +17,7 @@ function FilterSection({
   onChange,
 }: FilterSectionProps) {
   return (
-    <div className="border-b border-gray-200 py-5">
+    <div className=" border-b border-gray-200 py-5">
       <h2 className="mb-5 text-xl font-semibold">
         {title}
       </h2>

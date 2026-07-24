@@ -20,7 +20,7 @@ function ProductToolbar({sort, onSortChange}: ProductToolbarProps) {
           <span>Keyboard</span>
         </div>
 
-        <p className="text-sm">
+        <p className="hidden md:text-sm">
           Showing 1–24 of 35 results
         </p>
 

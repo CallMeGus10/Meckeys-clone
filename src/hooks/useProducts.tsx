@@ -8,7 +8,7 @@ interface ProductsResponse {
 }
 
 async function fetchProducts(page: number): Promise<ProductsResponse> {
-  const limit = 8;
+  const limit = 10;
   const response = await api.get(
     `/products?_page=${page}&_per_page=${limit}`
   );
